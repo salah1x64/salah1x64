@@ -1,16 +1,21 @@
-## Hi there 👋
+# > Salah@github:~$ whoami
+Fullstack Developer | UI & Backend Builder
+Learning @ `127.0.0.1`  
 
-<!--
-**salah1x64/salah1x64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## > Tech Stack
+```bash
+Languages:   C | JavaScript | Python | PHP | SQL
+Frameworks: VueJs | Node.js | React | ShadCN
+Tools:       Git | Docker | Figma
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## > Running Processes
+```bash
+./optimize.sh --no-bugs
+./deploy.sh --max-performance
+echo "Stay curious, keep building."
+```
